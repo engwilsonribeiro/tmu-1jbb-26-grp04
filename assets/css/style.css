@@ -166,10 +166,17 @@ input, select, textarea {
 }
 
 .marca-simbolo {
-    background: #852cfb;
-    color: black;
-    padding: 50px;
-    font-size: 40px;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.marca-simbolo img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
 }
 
 .preview {

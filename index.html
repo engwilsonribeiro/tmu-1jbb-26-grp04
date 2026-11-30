@@ -54,7 +54,8 @@ input,select,textarea{display:block;width:100%;padding:10px;margin:8px 0 15px;bo
 .cores{display:flex;gap:10px;margin:15px 0;flex-wrap:wrap}
 .cor{width:30px;height:30px;background:var(--cor);border:1px solid #ccc;cursor:pointer;border-radius:50%}
 .selecionada{outline:2px solid #852cfb;outline-offset:3px}
-.marca-simbolo{background:#852cfb;color:black;padding:50px;font-size:40px}
+.marca-simbolo{flex:1;display:flex;justify-content:center;align-items:center}
+.marca-simbolo img{display:block;width:100%;max-width:500px;height:auto}
 .preview{flex:1;min-width:0}
 .preview-topo{display:flex;justify-content:space-between;gap:10px;font-size:10px;font-weight:bold}
 .tenis-preview-img{display:block;width:100%;max-height:290px;object-fit:contain;margin:15px auto;mix-blend-mode:multiply;transition:filter .25s}
@@ -134,17 +135,17 @@ footer{flex-direction:column;gap:15px}
 <div class="hero-imagem">
 <div class="selo">SEU<br>ESTILO<br><b>✦</b></div>
 <div class="carousel-tenis">
-<div class="slide-tenis ativo"><img src="assets/images/street flow.jpg" alt="Tênis branco"></div>
-<div class="slide-tenis slide-foto-natural"><img src="assets/images/urban roxo.jpg" alt="Tênis roxo"></div>
-<div class="slide-tenis slide-escuro"><img src="assets/images/toon original.jpg" alt="Tênis escuro"></div>
+<div class="slide-tenis ativo"><img src="assets/images/urbanroxo.jpg" alt="Tênis branco"></div>
+<div class="slide-tenis slide-foto-natural"><img src="assets/images/streetfloow.jpg" alt="Tênis roxo"></div>
+<div class="slide-tenis slide-escuro"><img src="assets/images/tenistoon.jpg" alt="Tênis escuro"></div>
 </div>
 <div class="carrossel-controles">
 <button type="button" id="slideAnterior" aria-label="Imagem anterior"></button>
 <div class="pontos">
-<button class="ponto ativo" type="button" aria-label="Tênis branco"></button>
-<button class="ponto" type="button" aria-label="Tênis roxo"></button>
-<button class="ponto" type="button" aria-label="Tênis escuro"></button>
-</div>
+<button class="ponto ativo" type="button" aria-label="Tênisbranco"></button>
+<button class="ponto" type="button" aria-label="Tênisroxo"></button>
+<button class="ponto" type="button" aria-label="Tênisescuro"></button>
+</div> 
 <button type="button" id="slideProximo" aria-label="Próxima imagem">›</button>
 </div>
 <p class="imagem-legenda">UM MODELO. MIL POSSIBILIDADES.</p>
@@ -159,21 +160,21 @@ footer{flex-direction:column;gap:15px}
 
 <div class="grade-modelos">
 <article class="modelo-card">
-<div class="produto"><img class="foto-original" src="assets/images/urban roxo.jpg" alt="Tênis Urban Classic"><span class="numero">01</span></div>
+<div class="produto"><img class="foto-original" src="assets/images/toonoriginal.jpg" alt="Tênis Urban Classic"><span class="numero">01</span></div>
 <h3>Urban Classic</h3><p>Clássico, versátil e cheio de atitude.</p>
-<button class="botao-card" data-modelo="Urban Classic">Personalizar →</button>
+<button class="botao-card" data-modelo="ToonOriginal">Personalizar →</button>
 </article>
 
 <article class="modelo-card">
-<div class="produto produto-cinza"><img src="assets/images/street flow.jpg" alt="Street Flow branco"><span class="numero">02</span></div>
+<div class="produto produto-cinza"><img src="assets/images/streetfloow.jpg" alt="Street Flow branco"><span class="numero">02</span></div>
 <h3>Street Flow</h3><p>Conforto para acompanhar seu ritmo.</p>
-<button class="botao-card" data-modelo="Street Flow">Personalizar →</button>
+<button class="botao-card" data-modelo="StreetFlow">Personalizar →</button>
 </article>
 
 <article class="modelo-card">
-<div class="produto produto-branco"><img class="foto-preta" src="assets/images/toon original.jpg" alt="Toon Original escuro"><span class="numero">03</span></div>
+<div class="produto produto-branco"><img class="foto-preta" src="assets/images/tenistoon.jpg " alt="Toon Original escuro"><span class="numero">03</span></div>
 <h3>Toon Original</h3><p>Um visual diferente para se destacar.</p>
-<button class="botao-card" data-modelo="Toon Original">Personalizar →</button>
+<button class="botao-card" data-modelo="ToonOriginal">Personalizar →</button>
 </article>
 </div>
 </section>
@@ -187,8 +188,8 @@ footer{flex-direction:column;gap:15px}
 <select id="modelo">
 <option>Urban Classic</option> <assets/images/tenis urban azul e dourado.jpeg>
 </assets>
-<option>Street Flow</option>
-<option>Toon Original</option>
+<option>StreetFlow</option>
+<option>ToonOriginal</option>
 </select>
 <label>Cor principal</label>
 <div class="cores">
@@ -204,14 +205,14 @@ footer{flex-direction:column;gap:15px}
 
 <div class="preview">
 <div class="preview-topo"><span>PRÉVIA DO SEU TÊNIS</span><span>● PERSONALIZÁVEL</span></div>
-<img class="tenis-preview-img" id="tenisPreview" src="assets/images/IMG-20260922-WA0049.jpg" alt="Prévia do tênis personalizado">
-<h3 id="nomePreview">Urban Classic</h3>
+<img class="tenis-preview-img" id="tenisPreview" src="assets/images/tenisurbanazuldourado.jpeg" alt="Prévia do tênis personalizado">
+<h3 id="nomePreview">UrbanClassic</h3>
 <p>A sua criatividade é o limite.</p>
 </div>
 </section>
 
 <section id="marca" class="pagina marca secao">
-<div class="marca-simbolo">ST<span>✦</span></div>
+<div class="marca-simbolo"><img src="assets/images/logo.png" alt="Sneakers Toon"></div>
 <div class="marca-texto">
 <p class="tag">MAIS QUE UM TÊNIS</p>
 <h2>Seu caminho.<br>Suas escolhas<span>.</span></h2>
